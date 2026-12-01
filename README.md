@@ -44,6 +44,11 @@ Create a `FoodItem` model with the following fields:
 9. Add Edit and Delete actions for each food record.
 10. Test all CRUD operations in the browser.
 
+## Program : 
+
 ## Expected Result:
 
 A working Django MVT application that performs Create, Read, Update, and Delete operations on food records using Django ORM. The application should display nutritional information, food categories, and consumability status in an organized table format.
+## Output:
+<img width="1917" height="1040" alt="image" src="https://github.com/user-attachments/assets/f7406ae1-b898-4adb-98ac-1357dd6c0dad" />
+
