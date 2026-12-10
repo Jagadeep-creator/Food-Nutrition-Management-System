@@ -2,7 +2,7 @@
 # CRUD-Food-Nutrition-Management-System
 
 ## Exercise: Django MVT – CRUD Operations
-
+## DATE: 23-10-26
 **Title:** Food Nutrition Management System
 
 **Aim:** To develop a simple Food Nutrition Management System using Django MVT architecture and perform CRUD operations using Django ORM.
